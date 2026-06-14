@@ -45,50 +45,83 @@ def home():
 
 
 def get_iq_context(text: str):
-    context = foundry_iq_retrieve(text)
-    if context:
-        return context
-    return "No relevant knowledge base information found."
+    return foundry_iq_retrieve(text)
 
 
 @app.post("/generate-roadmap")
 def generate_roadmap(data: UserInput):
-
+    
     iq_context = get_iq_context(data.goal)
 
     prompt = f"""
-You are PathPilot AI Career Mentor.
-
-Use the following knowledge base context (Foundry IQ Layer):
-{iq_context}
-
 Student Name: {data.name}
 Skills: {data.skills}
 Interests: {data.interests}
 Career Goal: {data.goal}
 
-Rules:
-- Always prioritize knowledge base context first
-- If context is insufficient, use reasoning
-- Avoid generic advice
-- Be structured and professional
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
 
-Generate a highly personalized Career Intelligence Report.
+Act as an expert AI Career Mentor.
+Generate highly personalized output.
+
+Use student's actual name throughout the report.
+
+Avoid generic advice.
+
+Provide practical recommendations.
+
+Make response professional, structured and career-focused. 
+
+Generate a highly personalized, deep-dive Career Intelligence Report. 
+
+Rules:
+- Provide comprehensive explanations for every recommendation.
+- Use the student's actual skills, interests, and goals to build a unique path.
+- Mention specific tools, frameworks, and industry-standard certifications.
+- Explain the logic behind each step (The "WHY").
+- Maintain a professional, mentorship-focused tone.
+- Use Markdown headers, bold text, and structured lists.
+- Avoid generic filler text.
+- Be thorough and detailed; do not worry about brevity. Provide actionable, high-quality content.
 
 Format:
+
 ## 🎯 Career Analysis
+- Provide a detailed evaluation of how their current background aligns with the goal. 
+- Analyze strengths and specific industry opportunities.
+
 ## 📚 Skill Gap Analysis
+- Break down Current vs. Missing skills in detail.
+- Provide a prioritized learning order with reasoning for each skill.
+
 ## 🗺 Learning Roadmap
+### Month 1-2: Foundation & Core Tech
+- Deep dive into topics, specific libraries/tools, and resources to use.
+
+### Month 3-4: Intermediate Application
+- Practical implementations and advanced concepts.
+
+### Month 5-6: Specialization & Mastery
+- Advanced projects, industry trends, and portfolio solidification.
+
 ## 🚀 Recommended Projects
+- Provide 3 high-impact portfolio projects. 
+- Include: Project Name, Skills Learned, Technical Stack, and a brief "How to build it" summary.
+
 ## 🎤 Interview Strategy
+- Provide detailed advice on technical topics to master.
+- Tips for project explanations and resume highlights for recruiters.
+
 ## 📈 Progress Milestones
+- Define clear, achievable goals for 30, 60, 90, and 180 days with specific outcome metrics.
 """
 
     completion = client.chat.completions.create(
-        messages=[{"role": "user", "content": prompt}],
+        messages=[{"role": "user", "content": prompt}], 
         model="llama-3.3-70b-versatile",
     )
-
+      
     return {
         "roadmap": completion.choices[0].message.content
     }
@@ -100,15 +133,15 @@ def career_analysis(data: ToolInput):
     iq_context = get_iq_context(data.about)
 
     prompt = f"""
-Knowledge Base Context:
-{iq_context}
-
 Skills: {data.skills}
 Interests: {data.interests}
-About Student: {data.about}
+About Student (Background/Context): {data.about}
 
-Generate ONLY Career Analysis report.
-Keep it under 250 words.
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
+
+Generate personalized and actionable insights.
+...
 """
 
     completion = client.chat.completions.create(
@@ -125,14 +158,15 @@ def skill_gap(data: ToolInput):
     iq_context = get_iq_context(data.about)
 
     prompt = f"""
-Knowledge Base Context:
-{iq_context}
-
 Skills: {data.skills}
 Interests: {data.interests}
-About Student: {data.about}
+About Student (Background/Context): {data.about}
 
-Generate ONLY Skill Gap Analysis.
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
+
+Generate personalized and actionable insights.
+...
 """
 
     completion = client.chat.completions.create(
@@ -149,14 +183,15 @@ def roadmap_builder(data: ToolInput):
     iq_context = get_iq_context(data.about)
 
     prompt = f"""
-Knowledge Base Context:
-{iq_context}
-
 Skills: {data.skills}
 Interests: {data.interests}
-About Student: {data.about}
+About Student (Background/Context): {data.about}
 
-Generate ONLY structured learning roadmap.
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
+
+Generate structured roadmap.
+...
 """
 
     completion = client.chat.completions.create(
@@ -173,14 +208,15 @@ def project_recommender(data: ToolInput):
     iq_context = get_iq_context(data.about)
 
     prompt = f"""
-Knowledge Base Context:
-{iq_context}
-
 Skills: {data.skills}
 Interests: {data.interests}
-About Student: {data.about}
+About Student (Background/Context): {data.about}
 
-Generate ONLY 3 project ideas.
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
+
+Generate project ideas.
+...
 """
 
     completion = client.chat.completions.create(
@@ -197,14 +233,15 @@ def interview_planner(data: ToolInput):
     iq_context = get_iq_context(data.about)
 
     prompt = f"""
-Knowledge Base Context:
-{iq_context}
-
 Skills: {data.skills}
 Interests: {data.interests}
-About Student: {data.about}
+About Student (Background/Context): {data.about}
 
-Generate ONLY Interview Preparation Plan.
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
+
+Generate interview plan.
+...
 """
 
     completion = client.chat.completions.create(
@@ -221,14 +258,15 @@ def progress_tracker(data: ToolInput):
     iq_context = get_iq_context(data.about)
 
     prompt = f"""
-Knowledge Base Context:
-{iq_context}
-
 Skills: {data.skills}
 Interests: {data.interests}
-About Student: {data.about}
+About Student (Background/Context): {data.about}
 
-Generate ONLY Progress Milestones.
+Knowledge Base Context (Foundry IQ Layer):
+{iq_context}
+
+Generate milestones.
+...
 """
 
     completion = client.chat.completions.create(
