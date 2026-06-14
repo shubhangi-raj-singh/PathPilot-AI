@@ -132,3 +132,7 @@ Built as part of an AI hackathon project.
 # ⚡ Note
 
 PathPilot focuses on structured career guidance rather than just chatbot-style answers.
+
+## Architecture Diagram
+
+![Architecture](docs/architecture.png)
