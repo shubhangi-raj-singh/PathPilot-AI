@@ -1,103 +1,134 @@
-# PathPilot AI
+# 🚀 PathPilot AI
 
-## Tagline
+PathPilot is an AI-powered career guidance assistant that helps users understand their skills, plan learning paths, and build career direction in a structured way.
 
-Your AI-Powered Career Navigation Agent
+It acts like a personalized AI mentor that breaks down career goals into clear actionable steps.
 
-## Overview
+---
 
-PathPilot AI is an intelligent career guidance platform that helps students discover the right career path through AI-powered insights and personalized recommendations.
+# 💡 Problem
 
-The platform analyzes a student's skills, interests, background, and career goals to generate customized career reports, identify skill gaps, recommend projects, create learning roadmaps, and provide interview preparation strategies.
+Students often struggle with:
+- Choosing the right career direction
+- Understanding skill gaps
+- Planning a structured roadmap
+- Finding relevant projects
+- Interview preparation
 
-## Key Features
+PathPilot solves this by generating personalized AI-driven career guidance.
 
-### Career Analyzer
+---
 
-Analyzes student strengths, interests, and potential career opportunities.
+# 🧠 Solution
 
-### Skill Gap Detector
+PathPilot provides:
+- Career Analysis
+- Skill Gap Analysis
+- Learning Roadmaps
+- Project Suggestions
+- Interview Preparation Plans
+- Progress Milestones
 
-Identifies missing skills required to achieve a target career goal.
+Everything is personalized based on user input.
 
-### Roadmap Builder
+---
 
-Generates a structured learning roadmap with actionable milestones.
+# 🧩 Microsoft IQ Integration
 
-### Project Recommender
+This project implements a lightweight **Foundry IQ-style retrieval system**.
 
-Suggests practical projects that strengthen skills and portfolios.
+Instead of directly sending user input to the LLM, the system first retrieves relevant context from a structured knowledge base.
 
-### Interview Planner
+### Flow:
+User Input → Knowledge Base Retrieval → Context Injection → LLM Response
 
-Provides preparation strategies, focus areas, and interview guidance.
+### Components:
+- faq.json (knowledge base)
+- retriever.py (search layer)
+- context-aware prompts
 
-### Progress Tracker
+### Why:
+- Reduces hallucination
+- Improves accuracy
+- Ensures grounded AI responses
 
-Helps students monitor growth and learning milestones.
+---
 
-### AI Career Roadmap Generator
+# 🏗 Architecture
 
-Creates a complete personalized career report based on user inputs.
+Frontend (React)
+→ FastAPI Backend
+→ Retrieval Layer (IQ Simulation)
+→ Knowledge Base (FAQ JSON)
+→ Groq LLM (LLaMA 3.3)
+→ Response
 
-### PDF Export
+---
 
-Allows users to download their AI-generated career report as a PDF.
-Loading States
-Provides a smooth user experience while AI responses are being generated.
+# ⚙️ Tech Stack
 
-Error Handling
-Displays user-friendly messages when the server or network is unavailable.
+Frontend:
+- React + Vite
 
-## Tech Stack
+Backend:
+- FastAPI
+- Python
 
-### Frontend
+AI:
+- Groq API (LLaMA 3.3)
+- Custom Retrieval System
 
-* React.js
-* Vite
-* CSS
-* Axios
-* React Router
+---
 
-### Backend
+# 📁 Structure
 
-* FastAPI
-* Python
-* REST API
+backend/
+ ├── knowledge_base/
+ │     ├── faq.json
+ │     ├── help.txt
+ │     ├── rules.txt
+ ├── retriever.py
+ ├── main.py
 
-### AI Engine
+---
 
-* Groq LLM
+# 🔍 Features
 
-### Utilities
+- AI Career Mentor
+- Skill Gap Detection
+- Roadmap Generator
+- Project Suggestions
+- Interview Preparation
+- Progress Tracking
+- Knowledge-based grounded responses
 
-* jsPDF
+---
 
-### Version Control
+# 🧠 How it works
 
-* Git
-* GitHub
+1. User enters profile or question
+2. System searches FAQ knowledge base
+3. Relevant context is extracted
+4. Context is added into LLM prompt
+5. Final response is generated
 
-## How It Works
+---
 
-1. User enters skills, interests, and career goals.
-2. AI analyzes the profile.
-3. Personalized recommendations are generated.
-4. A complete career roadmap is created.
-5. Users can download the report as a PDF.
+# 📌 Future Scope
 
-## Future Scope
+- Semantic search upgrade (embeddings)
+- User memory system
+- Real-time job market integration
+- Better personalization
 
-* User Authentication
-* Login & Signup System
-* Saved Career Reports
-* Progress History Dashboard
-* Database Integration
-* Career Recommendation Analytics
-* AI Mentor Chat Assistant
+---
 
-## Author
+# 👩‍💻 Author
 
-Shubhangi Raj Singh
+Built as part of an AI hackathon project.
 
-Built for AI Agent Hackathon 2026.
+---
+
+# ⚡ Note
+
+PathPilot focuses on structured career guidance rather than just chatbot-style answers.

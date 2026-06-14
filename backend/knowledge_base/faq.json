@@ -1,0 +1,30 @@
+[
+  {
+    "question": "What is PathPilot?",
+    "answer": "PathPilot is an AI-powered agent that helps users plan, organize, and complete tasks efficiently using step-by-step intelligent guidance."
+  },
+  {
+    "question": "How does PathPilot work?",
+    "answer": "PathPilot uses an AI reasoning system that breaks user queries into structured steps and provides optimized solutions based on its knowledge base."
+  },
+  {
+    "question": "What can PathPilot do?",
+    "answer": "It can assist in planning, decision-making, workflow guidance, and answering queries using an intelligent retrieval-based system."
+  },
+  {
+    "question": "Is PathPilot using AI?",
+    "answer": "Yes, PathPilot uses an AI agent integrated with a retrieval-based knowledge system to generate accurate and contextual responses."
+  },
+  {
+    "question": "What is the main feature of PathPilot?",
+    "answer": "Its main feature is structured reasoning, where it combines AI responses with a knowledge base to reduce hallucinations and improve accuracy."
+  },
+  {
+    "question": "Can PathPilot make mistakes?",
+    "answer": "PathPilot tries to reduce errors using a knowledge base, but like all AI systems, it may still have limitations depending on input clarity."
+  },
+  {
+    "question": "Does PathPilot store user data?",
+    "answer": "PathPilot does not permanently store personal user data and focuses only on processing the current session input."
+  }
+]

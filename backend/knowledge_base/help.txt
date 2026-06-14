@@ -1,0 +1,15 @@
+HOW TO USE PATHPILOT
+
+1. Type your question in the input box
+2. Click submit or press enter
+3. Wait for AI response
+4. Read structured answer based on knowledge base
+
+FEATURES:
+- AI-powered task assistance
+- Structured reasoning system
+- Knowledge-based grounded answers
+- Fast response generation
+
+TIP:
+Ask clear and specific questions for best results.
