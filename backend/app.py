@@ -119,7 +119,7 @@ Format:
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}], 
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
       
     return {
@@ -146,7 +146,7 @@ Generate personalized and actionable insights.
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
 
     return {"result": completion.choices[0].message.content}
@@ -171,7 +171,7 @@ Generate personalized and actionable insights.
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
 
     return {"result": completion.choices[0].message.content}
@@ -196,7 +196,7 @@ Generate structured roadmap.
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
 
     return {"result": completion.choices[0].message.content}
@@ -221,7 +221,7 @@ Generate project ideas.
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
 
     return {"result": completion.choices[0].message.content}
@@ -246,7 +246,7 @@ Generate interview plan.
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
 
     return {"result": completion.choices[0].message.content}
@@ -271,7 +271,7 @@ Generate milestones.
 
     completion = client.chat.completions.create(
         messages=[{"role": "user", "content": prompt}],
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
     )
 
     return {"result": completion.choices[0].message.content}
