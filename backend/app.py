@@ -122,7 +122,9 @@ Format:
 - Tips for project explanations and resume highlights for recruiters.
 
 ## 📈 Progress Milestones
-- Define clear, achievable goals for 30, 60, 90, and 180 days with specific outcome metrics.
+- Define separate and realistic goals for 30, 60, 90, and 180 days.
+- Present each milestone under its own heading with clear action steps and measurable outcomes.
+- Use simple bullet points instead of tables.
 """
 
     completion = client.chat.completions.create(
@@ -150,6 +152,19 @@ Knowledge Base Context (Foundry IQ Layer):
 
 Generate personalized and actionable insights.
 ...
+Writing and Formatting Rules:
+- Write in simple, easy-to-understand English.
+- Use clear headings for different topics.
+- Keep every point separate.
+- Use short paragraphs and bullet points.
+- Explain each recommendation clearly.
+- Avoid combining multiple topics into one paragraph.
+- Do not use Markdown tables.
+- Do not use pipe symbols (|) for formatting.
+- Do not use horizontal separators (---).
+- Do not include HTML entities such as &#x20;.
+- Keep the response readable and student-friendly.
+- Do not repeat the same information unnecessarily.
 """
 
     completion = client.chat.completions.create(
@@ -175,6 +190,19 @@ Knowledge Base Context (Foundry IQ Layer):
 
 Generate personalized and actionable insights.
 ...
+Writing and Formatting Rules:
+- Write in simple, easy-to-understand English.
+- Use clear headings for different topics.
+- Keep every point separate.
+- Use short paragraphs and bullet points.
+- Explain each recommendation clearly.
+- Avoid combining multiple topics into one paragraph.
+- Do not use Markdown tables.
+- Do not use pipe symbols (|) for formatting.
+- Do not use horizontal separators (---).
+- Do not include HTML entities such as &#x20;.
+- Keep the response readable and student-friendly.
+- Do not repeat the same information unnecessarily.
 """
 
     completion = client.chat.completions.create(
@@ -200,6 +228,19 @@ Knowledge Base Context (Foundry IQ Layer):
 
 Generate structured roadmap.
 ...
+Writing and Formatting Rules:
+- Write in simple, easy-to-understand English.
+- Use clear headings for different topics.
+- Keep every point separate.
+- Use short paragraphs and bullet points.
+- Explain each recommendation clearly.
+- Avoid combining multiple topics into one paragraph.
+- Do not use Markdown tables.
+- Do not use pipe symbols (|) for formatting.
+- Do not use horizontal separators (---).
+- Do not include HTML entities such as &#x20;.
+- Keep the response readable and student-friendly.
+- Do not repeat the same information unnecessarily.
 """
 
     completion = client.chat.completions.create(
@@ -225,6 +266,19 @@ Knowledge Base Context (Foundry IQ Layer):
 
 Generate project ideas.
 ...
+Writing and Formatting Rules:
+- Write in simple, easy-to-understand English.
+- Use clear headings for different topics.
+- Keep every point separate.
+- Use short paragraphs and bullet points.
+- Explain each recommendation clearly.
+- Avoid combining multiple topics into one paragraph.
+- Do not use Markdown tables.
+- Do not use pipe symbols (|) for formatting.
+- Do not use horizontal separators (---).
+- Do not include HTML entities such as &#x20;.
+- Keep the response readable and student-friendly.
+- Do not repeat the same information unnecessarily.
 """
 
     completion = client.chat.completions.create(
@@ -250,6 +304,19 @@ Knowledge Base Context (Foundry IQ Layer):
 
 Generate interview plan.
 ...
+Writing and Formatting Rules:
+- Write in simple, easy-to-understand English.
+- Use clear headings for different topics.
+- Keep every point separate.
+- Use short paragraphs and bullet points.
+- Explain each recommendation clearly.
+- Avoid combining multiple topics into one paragraph.
+- Do not use Markdown tables.
+- Do not use pipe symbols (|) for formatting.
+- Do not use horizontal separators (---).
+- Do not include HTML entities such as &#x20;.
+- Keep the response readable and student-friendly.
+- Do not repeat the same information unnecessarily.
 """
 
     completion = client.chat.completions.create(
@@ -275,6 +342,19 @@ Knowledge Base Context (Foundry IQ Layer):
 
 Generate milestones.
 ...
+Writing and Formatting Rules:
+- Write in simple, easy-to-understand English.
+- Use clear headings for different topics.
+- Keep every point separate.
+- Use short paragraphs and bullet points.
+- Explain each recommendation clearly.
+- Avoid combining multiple topics into one paragraph.
+- Do not use Markdown tables.
+- Do not use pipe symbols (|) for formatting.
+- Do not use horizontal separators (---).
+- Do not include HTML entities such as &#x20;.
+- Keep the response readable and student-friendly.
+- Do not repeat the same information unnecessarily.
 """
 
     completion = client.chat.completions.create(
