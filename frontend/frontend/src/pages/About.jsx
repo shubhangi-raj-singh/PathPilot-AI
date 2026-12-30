@@ -58,7 +58,7 @@ function About() {
           <ul>
             <li>React.js Frontend</li>
             <li>FastAPI Backend</li>
-            <li>Google Gemini AI</li>
+            <li>Groq AI</li>
             <li>REST API Architecture</li>
           </ul>
 
